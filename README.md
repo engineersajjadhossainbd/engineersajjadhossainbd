@@ -47,6 +47,8 @@ Electrical & Electronic Engineer with **7+ years** across telecom operations, fa
 | [⚡ Smart Grid Fault-Detection Prototype](https://github.com/engineersajjadhossainbd/smart-grid-fault-detection-prototype) | Smart grid protection prototype with real-time fault detection | Prototype (2018–2020) |
 | [🌿 Green Telecom Energy Optimization](https://github.com/engineersajjadhossainbd/green-telecom-energy-optimization) | Energy-efficient, sustainable telecom infrastructure research | Research & articles |
 | [📡 Telecom Operations Automation](https://github.com/engineersajjadhossainbd/telecom-operations-automation) | RPA and analytics case studies from SOC/TOC operations | Industry case study |
+| [🤖 Embedded Systems & IoT Projects](https://github.com/engineersajjadhossainbd/embedded-iot-projects) | Robo-soccer car (Arduino/Bluetooth, award-winning), automated water level indicator, PID temperature control — control logic as tested Python simulations | Undergraduate projects (2018–2020) |
+| ✍️ Science & Technology Communication | Analytical articles on energy systems, telecom infrastructure, renewable-energy policy and smart agriculture (The Daily Jaijaidin / The Daily Delta Times) | Ongoing |
 
 ## 📄 Selected Publications
 
